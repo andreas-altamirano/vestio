@@ -1,0 +1,20 @@
+# Secrets & credentials
+.env
+credentials.json
+token.json
+
+# Your personal settings
+vestio_settings.json
+
+# Your actual wardrobe data
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
